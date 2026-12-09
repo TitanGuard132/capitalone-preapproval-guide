@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://titanguard132.github.io/capitalone-preapproval-guide/sitemap.xml
