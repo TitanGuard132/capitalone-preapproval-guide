@@ -2,10 +2,14 @@
 
 > **Disclosure:** This independent educational guide includes a personal Capital One Refer-a-Friend link. If you are a new Capital One credit card customer and are approved after applying through the link, the referrer may receive a referral bonus from Capital One at no extra cost to you. All card offers, APRs, and approval decisions are determined solely by Capital One.
 
-## Live Bilingual Interactive Guides
-- **English Guide:** https://titanguard132.github.io/capitalone-preapproval-guide/
-- **راهنمای فارسی (ویژه فارسی‌زبانان و دانشجویان در آمریکا):** https://titanguard132.github.io/capitalone-preapproval-guide/fa.html
+## Live Bilingual Interactive Guides & Articles
+- **English Interactive Hub:** https://titanguard132.github.io/capitalone-preapproval-guide/
+- **راهنمای فارسی تعاملی (ویژه فارسی‌زبانان و دانشجویان در آمریکا):** https://titanguard132.github.io/capitalone-preapproval-guide/fa.html
 - **Official Capital One Pre-Approval Referral Link:** https://i.capitalone.com/JjxWjwQrs
+- **Substack English Guide:** https://behroocreditguide.substack.com/p/how-to-check-your-capital-one-credit
+- **Substack Persian Guide:** https://behroocreditguide.substack.com/p/33f
+- **Telegraph English Instant View:** https://telegra.ph/Capital-One-90-Second-Pre-Approval-Guide-14-Cards-With-Zero-Credit-Score-Impact-12-09
+- **Telegraph Persian Instant View:** https://telegra.ph/راهنمای-دریافت-کارت-اعتباری-کپیتال-وان-در-آمریکا-بدون-افت-کردیت-اسکور-12-09
 
 ## Why Check Pre-Approval First?
 - **Zero credit score impact** for the initial 90-second eligibility check (soft credit inquiry only; hard pull happens only if you accept an offer and submit a full application).
