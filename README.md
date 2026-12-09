@@ -31,3 +31,8 @@
 2. Click **"Check My Eligibility"** from that landing page and remain in the same tab.
 3. Confirm the top notice reads **"your referral information has been applied."**
 4. If choosing a Secured card, fund the required refundable security deposit to open the account.
+
+---
+### Bonus Tech Guide: Private & Uncensored AI (Give $10, Get $10 Venice AI Credits)
+- **Claim $10 Free Venice Pro & API Credits:** https://venice.ai/chat?ref=jLW2QD
+- **Bilingual Venice AI vs. ChatGPT/Claude Privacy Guide:** https://titanguard132.github.io/venice-ai-private-guide/
