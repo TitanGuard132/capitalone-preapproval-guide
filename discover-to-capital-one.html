@@ -28,6 +28,31 @@
     .btn { display:inline-block; background:var(--accent); color:#052e16; text-decoration:none; font-weight:800; padding:14px 24px; border-radius:12px; margin-top:10px; }
     footer { margin-top:36px; padding-top:18px; border-top:1px solid var(--border); color:var(--muted); font-size:0.86rem; }
   </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do existing Discover credit cardholders still qualify for Capital One referral pre-approval?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Per Capital One official referral terms, holding a Discover card does not disqualify you from being treated as a new Capital One cardholder when checking 14-card soft-pull pre-approval via https://i.capitalone.com/JjxWjwQrs."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does checking Capital One pre-approval hurt my credit score?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Checking pre-approval through https://i.capitalone.com/JjxWjwQrs uses a soft inquiry with zero credit score impact; a hard pull occurs only if you formally submit an application for a specific card."
+      }
+    }
+  ]
+}
+  </script>
+<style>body{padding-bottom:92px !important;}</style>
 </head>
 <body>
 <!-- x-bonus-bar-v1 -->
@@ -69,5 +94,17 @@
     </article>
     <footer>Independent guide — not affiliated with Capital One or Discover. Always verify live APRs, fees, and terms on <code>capitalone.com</code>. Need a US card without an SSN? See our <a href="https://titanguard132.github.io/zolve-no-ssn-guide/">Zolve No-SSN Guide</a>.</footer>
   </div>
+<div class="sticky-bar" style="position:fixed;left:0;right:0;bottom:0;background:rgba(11,18,32,0.96);backdrop-filter:blur(10px);border-top:1px solid rgba(56,189,248,0.45);padding:11px 16px;z-index:999;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Arial,sans-serif;">
+  <div style="max-width:980px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
+    <strong style="font-size:14px;color:#f1f5f9;">Capital One 14-Card Soft-Pull Pre-Approval • 0 Credit Score Impact • Discover Holders Qualify</strong>
+    <div style="display:flex;gap:8px;align-items:center;">
+      <button type="button" class="js-copy-cap" style="background:#22c55e;color:#052e16;border:none;font-weight:800;font-size:13px;padding:9px 14px;border-radius:10px;cursor:pointer;">Copy Official Link</button>
+      <a href="https://i.capitalone.com/JjxWjwQrs" target="_blank" rel="noopener noreferrer sponsored" style="background:#0284c7;color:#fff;text-decoration:none;font-weight:800;font-size:13px;padding:9px 16px;border-radius:10px;">Check Eligibility (90 Sec) →</a>
+    </div>
+  </div>
+</div>
+<script>
+(function(){var u="https://i.capitalone.com/JjxWjwQrs";document.querySelectorAll(".js-copy-cap").forEach(function(b){var o=b.textContent;b.addEventListener("click",function(){if(navigator.clipboard){navigator.clipboard.writeText(u).then(function(){b.textContent="Copied!";setTimeout(function(){b.textContent=o;},2200);});}else{window.prompt("Copy Capital One referral link:",u);}});});})();
+</script>
 </body>
 </html>
