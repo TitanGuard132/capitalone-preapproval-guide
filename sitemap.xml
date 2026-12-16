@@ -1,37 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://titanguard132.github.io/capitalone-preapproval-guide/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://titanguard132.github.io/capitalone-preapproval-guide/" />
-    <xhtml:link rel="alternate" hreflang="fa" href="https://titanguard132.github.io/capitalone-preapproval-guide/fa.html" />
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://titanguard132.github.io/capitalone-preapproval-guide/fa.html</loc>
-    <xhtml:link rel="alternate" hreflang="fa" href="https://titanguard132.github.io/capitalone-preapproval-guide/fa.html" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://titanguard132.github.io/capitalone-preapproval-guide/" />
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://titanguard132.github.io/capitalone-preapproval-guide/capital-one-referral-link-rules-2026.html</loc>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://titanguard132.github.io/capitalone-preapproval-guide/discover-to-capital-one.html</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://titanguard132.github.io/capitalone-preapproval-guide/quicksilver-savor-200-bonus.html</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://titanguard132.github.io/capitalone-preapproval-guide/student-and-secured-guide.html</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
+    <lastmod>2026-12-16</lastmod>
   </url>
 </urlset>
