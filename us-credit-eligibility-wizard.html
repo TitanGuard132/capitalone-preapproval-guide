@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>US Newcomer &amp; Student Credit Card Eligibility Wizard (2026–2027) — Capital One vs. Zolve</title>
+<meta name="description" content="Interactive 30-second US credit card eligibility wizard for F-1, OPT, H-1B, L-1, Green Card, and US residents. Find out instantly whether to use Capital One 14-card soft-pull or Zolve no-SSN checking.">
+<link rel="canonical" href="https://titanguard132.github.io/capitalone-preapproval-guide/us-credit-eligibility-wizard.html">
+<meta property="og:image" content="https://titanguard132.github.io/pins/pin-interactive-roi-wizard.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"US Credit Card Eligibility Wizard (Capital One vs Zolve)","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<style>
+:root{--bg:#0b1120;--card:#111827;--border:#1f2937;--text:#f3f4f6;--muted:#9ca3af;--accent:#38bdf8;--green:#34d399;--amber:#fbbf24;--red:#f87171}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;padding-bottom:84px}
+.topbar{background:#090d16;border-bottom:1px solid var(--border);padding:10px 14px;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;font-size:13px}
+.topbar a{color:#cbd5e1;text-decoration:none;padding:4px 10px;border-radius:999px;border:1px solid #1e293b}
+.topbar a:hover{border-color:var(--accent);color:#fff}
+.wrap{max-width:940px;margin:0 auto;padding:26px 18px}
+.badge{display:inline-block;padding:5px 12px;border-radius:999px;background:rgba(56,189,248,.14);color:var(--accent);font-weight:700;font-size:12px}
+h1{font-size:clamp(25px,4vw,38px);line-height:1.22;margin:14px 0 12px}
+h2{font-size:21px;margin:26px 0 10px;color:#fff}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:20px;margin:16px 0}
+.warn{background:rgba(251,191,36,.1);border:1px solid rgba(251,191,36,.5);border-radius:14px;padding:15px 18px;margin:16px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.btn{display:inline-block;background:var(--accent);color:#0b1120;font-weight:800;padding:11px 18px;border-radius:10px;text-decoration:none;border:none;cursor:pointer;font-size:15px}
+.btn-green{background:var(--green);color:#052e16}
+.btn-amber{background:var(--amber);color:#0b1120}
+.btn-ghost{background:transparent;color:#e5e7eb;border:1px solid #374151}
+.pill-btn{background:#0f172a;color:#e2e8f0;border:1px solid #334155;padding:10px 14px;border-radius:10px;cursor:pointer;font-weight:600;margin:4px}
+.pill-btn.active{background:var(--accent);color:#0b1120;border-color:var(--accent)}
+.result-box{background:#090d16;border:2px solid var(--accent);border-radius:16px;padding:20px;margin-top:16px}
+.kpi{font-size:32px;font-weight:900;color:var(--green)}
+label{display:block;margin:10px 0 6px;font-weight:700}
+input[type=range]{width:100%}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}
+th,td{border:1px solid var(--border);padding:10px;text-align:left}
+th{background:#0f172a}
+.sticky{position:fixed;left:0;right:0;bottom:0;background:rgba(9,13,22,.96);border-top:1px solid var(--border);padding:10px 16px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;z-index:50}
+.muted{color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<nav class="topbar" aria-label="Global Languages & Tools">
+  <a href="https://titanguard132.github.io/">EN Hub</a>
+  <a href="https://titanguard132.github.io/es.html">Español</a>
+  <a href="https://titanguard132.github.io/de.html">Deutsch</a>
+  <a href="https://titanguard132.github.io/fr.html">Français</a>
+  <a href="https://titanguard132.github.io/zh.html">中文</a>
+  <a href="https://titanguard132.github.io/fa.html">فارسی</a>
+  <a href="https://titanguard132.github.io/venice-ai-private-guide/venice-ai-roi-calculator.html">AI ROI Calc</a>
+  <a href="https://titanguard132.github.io/capitalone-preapproval-guide/us-credit-eligibility-wizard.html">Card Wizard</a>
+</nav>
+<main class="wrap">
+  <span class="badge">30-SECOND INTERACTIVE WIZARD • LIVE DEC 2026 RULES</span>
+  <h1>Which US Credit Card Path Should You Use Today?</h1>
+  <p>Answer 3 quick questions below to avoid wasted hard credit pulls or paused waitlists and jump straight to the right official pre-approval link.</p>
+
+  <div class="card">
+    <p><strong>1. Do you currently have a US SSN or ITIN?</strong></p>
+    <button class="pill-btn active" id="ssnYes" onclick="setState('ssn',true)">Yes — I have SSN or ITIN</button>
+    <button class="pill-btn" id="ssnNo" onclick="setState('ssn',false)">No SSN Yet (Incoming F-1 / J-1 / H-1B)</button>
+
+    <p style="margin-top:18px"><strong>2. Do you already hold a primary Capital One credit card?</strong></p>
+    <button class="pill-btn active" id="capNo" onclick="setState('cap',false)">No (New to Capital One)</button>
+    <button class="pill-btn" id="capYes" onclick="setState('cap',true)">Yes (Existing Capital One cardholder)</button>
+
+    <p style="margin-top:18px"><strong>3. Do you hold a Discover credit card?</strong></p>
+    <button class="pill-btn active" id="discNo" onclick="setState('disc',false)">No</button>
+    <button class="pill-btn" id="discYes" onclick="setState('disc',true)">Yes — I have Discover</button>
+  </div>
+
+  <div class="result-box" id="wizResult"></div>
+
+  <p class="muted" style="margin-top:18px">Disclosure: Independent decision tool containing personal referral links for Capital One (<code>9KJEW1AS</code>) and Zolve (<code>ZOLVE-8J86EQE</code>) at $0 extra cost to you. Always verify final terms on the issuer's official landing page.</p>
+</main>
+<div class="sticky">
+  <a class="btn btn-amber" href="https://i.capitalone.com/JjxWjwQrs" target="_blank" rel="noopener">Capital One 90-Sec Soft Pull</a>
+  <a class="btn btn-green" href="https://zolve.com/referral?referral_code=ZOLVE-8J86EQE" target="_blank" rel="noopener">Zolve No-SSN (ZOLVE-8J86EQE)</a>
+</div>
+<script>
+var st = { ssn: true, cap: false, disc: false };
+function setState(k, v){
+  st[k] = v;
+  document.getElementById('ssnYes').className = 'pill-btn' + (st.ssn ? ' active' : '');
+  document.getElementById('ssnNo').className = 'pill-btn' + (!st.ssn ? ' active' : '');
+  document.getElementById('capNo').className = 'pill-btn' + (!st.cap ? ' active' : '');
+  document.getElementById('capYes').className = 'pill-btn' + (st.cap ? ' active' : '');
+  document.getElementById('discNo').className = 'pill-btn' + (!st.disc ? ' active' : '');
+  document.getElementById('discYes').className = 'pill-btn' + (st.disc ? ' active' : '');
+  render();
+}
+function render(){
+  var box = document.getElementById('wizResult');
+  if(!st.ssn){
+    box.innerHTML = '<span class="badge" style="background:rgba(52,211,153,.18);color:#34d399">RECOMMENDED PATH: ZOLVE NO-SSN CHECKING + WAITLIST</span>'
+      + '<h2 style="margin-top:10px">Start With Zolve US Checking (No SSN Required)</h2>'
+      + '<p>As verified Dec 2026, Zolve temporarily paused new Credit Card applications while keeping High-Yield US Checking open. Open your account now with referral code <code>ZOLVE-8J86EQE</code> so you are ready when card intake reopens ($50 / 5,000 Z-Points on approved card + $1 purchase). Once you receive your campus SSN or OPT/H-1B SSN, come back for Capital One 90-second pre-approval!</p>'
+      + '<a class="btn btn-green" href="https://zolve.com/referral?referral_code=ZOLVE-8J86EQE" target="_blank" rel="noopener">Open Zolve With ZOLVE-8J86EQE</a> '
+      + '<a class="btn btn-ghost" href="https://titanguard132.github.io/zolve-no-ssn-guide/indian-students-spring-2027-us-credit-guide.html">Spring 2027 Student Guide</a>';
+  } else if(!st.cap){
+    var discNote = st.disc ? '<p style="color:#34d399"><strong>Great News on Discover:</strong> Official Capital One referral terms confirm Discover cardholders STILL qualify as new Capital One credit card customers!</p>' : '';
+    box.innerHTML = '<span class="badge" style="background:rgba(251,191,36,.18);color:#fbbf24">BEST IMMEDIATE MATCH: CAPITAL ONE 14-CARD SOFT-PULL</span>'
+      + '<h2 style="margin-top:10px">Check Pre-Approval Across 14 Capital One Cards in 90 Seconds ($0 Score Impact)</h2>'
+      + discNote
+      + '<p>You qualify to preview official offers across Quicksilver &amp; Savor ($200 cash bonus, $0 fee), Venture (75,000 miles), Student, and Secured cards with <strong>zero credit score impact</strong>. Verify Capital One shows: <em>"Behroo thinks you\'ll love a Capital One card."</em> (Excludes Venture X &amp; business cards.)</p>'
+      + '<a class="btn btn-amber" href="https://i.capitalone.com/JjxWjwQrs" target="_blank" rel="noopener">Check Capital One Eligibility (0 Score Impact)</a> '
+      + '<a class="btn btn-ghost" href="https://titanguard132.github.io/capitalone-preapproval-guide/capital-one-referral-link-rules-2026.html">Read Full 2026 Rules</a>';
+  } else {
+    box.innerHTML = '<span class="badge">EXISTING CAPITAL ONE HOLDER</span>'
+      + '<h2 style="margin-top:10px">Note: Existing Capital One Primary Cardholders Do Not Trigger Referral Bonuses</h2>'
+      + '<p>You can still check Capital One pre-approval directly, or explore our verified <strong>Venice AI Pro ($10 free AI &amp; API credits)</strong> offer if you use AI tools for work or coding!</p>'
+      + '<a class="btn" href="https://venice.ai/chat?ref=jLW2QD" target="_blank" rel="noopener">Explore Venice AI ($10 Pro Credits — jLW2QD)</a>';
+  }
+}
+render();
+</script>
+</body>
+</html>
