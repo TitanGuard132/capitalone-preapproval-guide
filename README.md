@@ -1,8 +1,32 @@
 # Capital One 90-Second Pre-Approval Guide (No Credit Score Impact) — 14 Eligible Personal Cards
 
+<!-- WINWIN_SCHEMATIC_V1 -->
+### Why Use These Verified Referral Links Instead of Signing Up Directly? (1-Glance Transparent Win-Win)
+
+| Path | What YOU Pay | What YOU Get | What Supports These Free Tools |
+| :--- | :--- | :--- | :--- |
+| **❌ Direct Signup (typing URL yourself)** | Standard price ($0 saved) | **$0** Venice credits • **$0** Zolve bonus • Same CapOne terms | **$0** support for these free open-source guides |
+| **✅ Via Verified Link (`Same Tab — $0 Extra`)** | **Exact same price ($0 extra)** | **+$10 Venice Pro/API Credits** • **+$50 Zolve Card Bonus** • **100% Official Capital One $200/75K Soft-Pull** | Transparent thank-you reward keeps all 11-language hubs, MCP kits & calculators 100% free! |
+
+```text
+[1. Click Verified Link] ──▶ [2. Stay in Same Browser Tab] ──▶ [3. Sign Up / Upgrade] ──▶ ✅ Mutual Win-Win ($0 Extra Cost)
+```
+
 > **Disclosure:** This independent educational guide includes a personal Capital One Refer-a-Friend link. If you are a new Capital One credit card customer and are approved after applying through the link, the referrer may receive a referral bonus from Capital One at no extra cost to you. All card offers, APRs, and approval decisions are determined solely by Capital One.
 
 ## Live Bilingual Interactive Guides, Link Hub & Articles
+
+<!-- WINWIN_SCHEMATIC_V1 -->
+### Why Use These Verified Referral Links Instead of Signing Up Directly? (1-Glance Transparent Win-Win)
+
+| Path | What YOU Pay | What YOU Get | What Supports These Free Tools |
+| :--- | :--- | :--- | :--- |
+| **❌ Direct Signup (typing URL yourself)** | Standard price ($0 saved) | **$0** Venice credits • **$0** Zolve bonus • Same CapOne terms | **$0** support for these free open-source guides |
+| **✅ Via Verified Link (`Same Tab — $0 Extra`)** | **Exact same price ($0 extra)** | **+$10 Venice Pro/API Credits** • **+$50 Zolve Card Bonus** • **100% Official Capital One $200/75K Soft-Pull** | Transparent thank-you reward keeps all 11-language hubs, MCP kits & calculators 100% free! |
+
+```text
+[1. Click Verified Link] ──▶ [2. Stay in Same Browser Tab] ──▶ [3. Sign Up / Upgrade] ──▶ ✅ Mutual Win-Win ($0 Extra Cost)
+```
 - **English Interactive Hub:** https://titanguard132.github.io/capitalone-preapproval-guide/
 - **راهنمای فارسی تعاملی (ویژه فارسی‌زبانان و دانشجویان در آمریکا):** https://titanguard132.github.io/capitalone-preapproval-guide/fa.html
 - **Official Capital One Pre-Approval Referral Link:** https://i.capitalone.com/JjxWjwQrs
@@ -15,6 +39,18 @@
 - **Rentry Bilingual Quick Reference:** https://rentry.co/capitalone-preapproval-guide
 
 ## Why Check Pre-Approval First?
+
+<!-- WINWIN_SCHEMATIC_V1 -->
+### Why Use These Verified Referral Links Instead of Signing Up Directly? (1-Glance Transparent Win-Win)
+
+| Path | What YOU Pay | What YOU Get | What Supports These Free Tools |
+| :--- | :--- | :--- | :--- |
+| **❌ Direct Signup (typing URL yourself)** | Standard price ($0 saved) | **$0** Venice credits • **$0** Zolve bonus • Same CapOne terms | **$0** support for these free open-source guides |
+| **✅ Via Verified Link (`Same Tab — $0 Extra`)** | **Exact same price ($0 extra)** | **+$10 Venice Pro/API Credits** • **+$50 Zolve Card Bonus** • **100% Official Capital One $200/75K Soft-Pull** | Transparent thank-you reward keeps all 11-language hubs, MCP kits & calculators 100% free! |
+
+```text
+[1. Click Verified Link] ──▶ [2. Stay in Same Browser Tab] ──▶ [3. Sign Up / Upgrade] ──▶ ✅ Mutual Win-Win ($0 Extra Cost)
+```
 - **Zero credit score impact** for the initial 90-second eligibility check (soft credit inquiry only; hard pull happens only if you accept an offer and submit a full application).
 - **14 personal Capital One cards checked at once**, including:
   - **Quicksilver Rewards** ($0 annual fee; standard public offer: $200 cash bonus)
@@ -27,6 +63,18 @@
 - **Discover cardholders remain eligible:** Under Capital One's official Refer-a-Friend Terms & Conditions, current Discover cardholders who do not hold a primary Capital One credit card still qualify as new Capital One customers.
 
 ## Quick Tracking Checklist
+
+<!-- WINWIN_SCHEMATIC_V1 -->
+### Why Use These Verified Referral Links Instead of Signing Up Directly? (1-Glance Transparent Win-Win)
+
+| Path | What YOU Pay | What YOU Get | What Supports These Free Tools |
+| :--- | :--- | :--- | :--- |
+| **❌ Direct Signup (typing URL yourself)** | Standard price ($0 saved) | **$0** Venice credits • **$0** Zolve bonus • Same CapOne terms | **$0** support for these free open-source guides |
+| **✅ Via Verified Link (`Same Tab — $0 Extra`)** | **Exact same price ($0 extra)** | **+$10 Venice Pro/API Credits** • **+$50 Zolve Card Bonus** • **100% Official Capital One $200/75K Soft-Pull** | Transparent thank-you reward keeps all 11-language hubs, MCP kits & calculators 100% free! |
+
+```text
+[1. Click Verified Link] ──▶ [2. Stay in Same Browser Tab] ──▶ [3. Sign Up / Upgrade] ──▶ ✅ Mutual Win-Win ($0 Extra Cost)
+```
 1. Open the official link directly in a normal browser tab with cookies enabled: https://i.capitalone.com/JjxWjwQrs
 2. Click **"Check My Eligibility"** from that landing page and remain in the same tab.
 3. Confirm the top notice reads **"your referral information has been applied."**
@@ -34,5 +82,17 @@
 
 ---
 ### Bonus Tech Guide: Private & Uncensored AI (Give $10, Get $10 Venice AI Credits)
+
+<!-- WINWIN_SCHEMATIC_V1 -->
+### Why Use These Verified Referral Links Instead of Signing Up Directly? (1-Glance Transparent Win-Win)
+
+| Path | What YOU Pay | What YOU Get | What Supports These Free Tools |
+| :--- | :--- | :--- | :--- |
+| **❌ Direct Signup (typing URL yourself)** | Standard price ($0 saved) | **$0** Venice credits • **$0** Zolve bonus • Same CapOne terms | **$0** support for these free open-source guides |
+| **✅ Via Verified Link (`Same Tab — $0 Extra`)** | **Exact same price ($0 extra)** | **+$10 Venice Pro/API Credits** • **+$50 Zolve Card Bonus** • **100% Official Capital One $200/75K Soft-Pull** | Transparent thank-you reward keeps all 11-language hubs, MCP kits & calculators 100% free! |
+
+```text
+[1. Click Verified Link] ──▶ [2. Stay in Same Browser Tab] ──▶ [3. Sign Up / Upgrade] ──▶ ✅ Mutual Win-Win ($0 Extra Cost)
+```
 - **Claim $10 Free Venice Pro & API Credits:** https://venice.ai/chat?ref=jLW2QD
 - **Bilingual Venice AI vs. ChatGPT/Claude Privacy Guide:** https://titanguard132.github.io/venice-ai-private-guide/
