@@ -108,3 +108,4 @@ text
 text
 [1. Click Verified Link] ──▶ [2. Stay in Same Browser Tab] ──▶ [3. Sign Up / Upgrade] ──▶ ✅ Mutual Win-Win ($0 Extra Cost)
 ```
+- **Quicksilver vs. Savor vs. Venture Year-1 Rewards Calculator (2026–2027):** https://titanguard132.github.io/capitalone-preapproval-guide/capital-one-quicksilver-vs-savor-vs-venture-2026.html
