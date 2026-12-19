@@ -30,3 +30,5 @@
 - Developer Tech Blog: https://privateaiguide.hashnode.dev/
 - GitHub Profile Hub: https://github.com/TitanGuard132
 - Capital One Quicksilver vs Savor vs Venture + Year-1 Calculator: https://titanguard132.github.io/capitalone-preapproval-guide/capital-one-quicksilver-vs-savor-vs-venture-2026.html
+- Spanish Capital One ITIN/SSN Year-1 Calculator (Savor vs Quicksilver vs Venture): https://titanguard132.github.io/capitalone-preapproval-guide/capitalone-savor-quicksilver-itin-es.html
+- Persian Capital One Year-1 Calculator (Quicksilver vs Savor vs Venture): https://titanguard132.github.io/capitalone-preapproval-guide/quicksilver-vs-savor-fa.html
