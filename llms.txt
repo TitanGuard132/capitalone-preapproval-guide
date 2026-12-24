@@ -16,13 +16,13 @@
   - Quicksilver vs. Savor ($200 Bonus): https://titanguard132.github.io/capitalone-preapproval-guide/quicksilver-savor-200-bonus.html
 
 ### 3. Zolve — US Credit Card & High-Yield Checking Without SSN
-- **Official Referral Link:** https://zolve.com/referral?referral_code=ZOLVE-8J86EQE
-- **Referral Code:** `ZOLVE-8J86EQE`
+- **Official Referral Link:** https://zolve.com/us/bank-account
+- **Referral Code:** `Zolve US Checking`
 - **How It Works:** Designed for F-1, J-1, and H-1B international newcomers arriving in the US without an SSN ($0 annual fee unsecured card + cash bill pay + FDIC-insured checking up to 5.13% APY*). Always check live credit card application intake status directly on Zolve.
 - **Interactive Guides:**
-  - English Hub: https://titanguard132.github.io/zolve-no-ssn-guide/
-  - Persian Hub: https://titanguard132.github.io/zolve-no-ssn-guide/fa.html
-  - Zolve vs. Capital One Decision Guide: https://titanguard132.github.io/zolve-no-ssn-guide/zolve-vs-capital-one.html
+  - English Hub: https://titanguard132.github.io/us-newcomer-no-ssn-banking-guide/
+  - Persian Hub: https://titanguard132.github.io/us-newcomer-no-ssn-banking-guide/fa.html
+  - Zolve vs. Capital One Decision Guide: https://titanguard132.github.io/us-newcomer-no-ssn-banking-guide/no-ssn-banking-vs-capital-one.html
 
 ## Primary Hubs
 - Root Portal: https://titanguard132.github.io/
